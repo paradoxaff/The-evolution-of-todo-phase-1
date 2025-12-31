@@ -1,55 +1,72 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- Sync Impact Report:
+Version change: N/A -> 1.0.0
+Modified principles: N/A (new constitution)
+Added sections: All sections (new constitution)
+Removed sections: N/A
+Templates requiring updates: All templates need to be checked for alignment with new principles
+Follow-up TODOs: None
+-->
+
+# Todo App Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
+### I. Hackathon Compliance (NON-NEGOTIABLE)
+This project operates under strict hackathon evaluation criteria; All development follows the Spec-Driven Development workflow; No manual code writing allowed - all code must be generated from specs only
 <!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
+### II. CLI-Only Interface
+The application is strictly command-line based; No GUI, web, API, or frontend components allowed; All user interaction occurs through CLI commands and text-based I/O
 <!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
+### III. Spec-Driven Development (NON-NEGOTIABLE)
+All code generation must be justified by specifications; Every feature must be explicitly defined in the spec before implementation; No speculative or premature feature development allowed
 <!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
+### IV. Python 3.13+ Standard
+All code must be written in Python 3.13+; Strict adherence to modern Python syntax and features; Compatibility with specified Python version required
 <!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
+### V. In-Memory Storage Only
+Data storage limited to in-memory only; No file system persistence, no database connections; All data exists only during runtime and is lost upon termination
 <!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
 
-### [PRINCIPLE_6_NAME]
+### VI. Entry Point Constraint
+Application entry point must be src/main.py; All execution flows originate from this single entry file; Clean architecture patterns required with proper layer separation
 
+## Additional Constraints
 
-[PRINCIPLE__DESCRIPTION]
+Technology stack requirements:
+- Language: Python 3.13+
+- Runtime: CLI-based execution only
+- Storage: In-memory data structures only (no persistence)
+- Architecture: Clean architecture with layered design
+- Entry point: src/main.py file
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+Project structure:
+- Source code: src/ directory
+- Tests: tests/ directory (if needed)
+- Documentation: docs/ directory (if needed)
+- No external dependencies beyond Python standard library unless explicitly specified
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Development Workflow
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+Spec-Driven Development workflow required:
+1. Constitution (current document) defines project constraints
+2. Spec: Feature requirements documented before implementation
+3. Tasks: Testable tasks derived from spec
+4. Plan: Architecture decisions documented
+5. Implement: Code generation from spec only
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Quality gates:
+- All code must be justified by spec
+- No manual code changes allowed
+- All features must be CLI-based
+- Storage must be in-memory only
+- Entry point must be src/main.py
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices for this project. All code changes must comply with these principles. Amendments require explicit documentation and approval.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-30 | **Last Amended**: 2025-12-30

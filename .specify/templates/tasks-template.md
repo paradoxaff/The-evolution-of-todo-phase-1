@@ -20,10 +20,10 @@ description: "Task list template for feature implementation"
 
 ## Path Conventions
 
-- **Single project**: `src/`, `tests/` at repository root
-- **Web app**: `backend/src/`, `frontend/src/`
-- **Mobile**: `api/src/`, `ios/src/` or `android/src/`
-- Paths shown below assume single project - adjust based on plan.md structure
+- **CLI Application**: `src/` (with `main.py` as entry point), `tests/` at repository root
+- **Web app**: NOT PERMITTED (violates CLI-only constraint)
+- **Mobile**: NOT PERMITTED (violates CLI-only constraint)
+- Paths shown below assume CLI application structure - adjust based on plan.md structure
 
 <!-- 
   ============================================================================
@@ -60,11 +60,11 @@ description: "Task list template for feature implementation"
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete
 
-Examples of foundational tasks (adjust based on your project):
+Examples of foundational tasks (adjust based on your CLI project):
 
-- [ ] T004 Setup database schema and migrations framework
-- [ ] T005 [P] Implement authentication/authorization framework
-- [ ] T006 [P] Setup API routing and middleware structure
+- [ ] T004 Setup in-memory data structures (no database allowed per constitution)
+- [ ] T005 [P] Implement CLI argument parsing framework
+- [ ] T006 [P] Setup CLI command routing structure
 - [ ] T007 Create base models/entities that all stories depend on
 - [ ] T008 Configure error handling and logging infrastructure
 - [ ] T009 Setup environment configuration management
@@ -233,9 +233,9 @@ With multiple developers:
 
 1. Team completes Setup + Foundational together
 2. Once Foundational is done:
-   - Developer A: User Story 1
-   - Developer B: User Story 2
-   - Developer C: User Story 3
+   - Developer A: User Story 1 (CLI commands/features)
+   - Developer B: User Story 2 (CLI commands/features)
+   - Developer C: User Story 3 (CLI commands/features)
 3. Stories complete and integrate independently
 
 ---
